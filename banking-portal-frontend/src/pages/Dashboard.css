@@ -1,0 +1,83 @@
+.dashboard-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logout-button, .admin-button {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.logout-button {
+  background-color: #e74c3c;
+  margin-left: 10px;
+}
+
+.admin-button {
+  background-color: #2ecc71;
+}
+
+.accounts-container {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.account-card {
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  min-width: 150px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  border: 1px solid #ccc;
+  transition: all 0.2s;
+}
+
+.account-card.selected {
+  border: 2px solid #4a90e2;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.transactions-container, .transfer-container, .create-account-container {
+  margin-top: 20px;
+}
+
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+}
+
+.transactions-table th, .transactions-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+input {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+.button {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: #4a90e2;
+  color: white;
+  cursor: pointer;
+  margin-top: 5px;
+}
